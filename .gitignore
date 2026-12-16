@@ -1,0 +1,14 @@
+# Datos privados: nunca subir
+.env
+*.env
+config_local.sh
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Registros
+*.log
+nohup.out
