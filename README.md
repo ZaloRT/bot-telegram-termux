@@ -1,7 +1,6 @@
 # 🤖 Bot de Telegram en Termux (Android)
 
 Bot personal de Telegram que corre las 24 horas en un **celular Android antiguo** (Samsung A51) usando **Termux**. Le da una segunda vida al equipo: lo convierte en un pequeño **servidor de archivos** y en un **monitor de su propio estado** (batería y temperatura), todo controlado desde Telegram.
-![Bot respondiendo en Telegram](captura_bot.jpeg)
 <img src="captura_bot.jpeg" alt="Bot respondiendo en Telegram" width="300">
 
 ## ✨ Funciones
